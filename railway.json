@@ -1,0 +1,14 @@
+{
+  "build": {
+    "builder": "DOCKERFILE",
+    "dockerfilePath": "./Dockerfile"
+  },
+  "deploy": {
+    "limitOverride": {
+      "containerLimits": {
+        "memoryBytes": 64000000000,
+        "cpu": 32
+      }
+    }
+  }
+}
